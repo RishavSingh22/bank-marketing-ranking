@@ -1,0 +1,11 @@
+scenario,model_score,times_baseline
+"baseline: no earlier campaign, cellular",0.0861,1.0
+"same, telephone",0.0472,0.5482
+"same, default unknown",0.0593,0.6886
+"same, student",0.201,2.3348
+"same, retired",0.1723,2.0015
+"same, age 25",0.0871,1.0116
+"same, age 65",0.0844,0.981
+earlier campaign: failure,0.0635,0.7373
+earlier campaign: success,0.3946,4.5844
+"earlier success, telephone",0.2553,2.9656

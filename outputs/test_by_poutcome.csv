@@ -1,0 +1,4 @@
+poutcome,rows,actual_yes,avg_pred,share
+failure,2145,0.2238,0.0912,0.2604
+nonexistent,4886,0.2513,0.0885,0.5932
+success,1205,0.6896,0.4562,0.1463

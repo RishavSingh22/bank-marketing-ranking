@@ -1,0 +1,16 @@
+ratio,policy,calls_per_1000,buyers_reached,profit_per_1000
+5,random 20% (expected),200.0,0.2,108.28
+5,call everyone,1000.0,1.0,541.4
+5,model top 20%,199.98,0.4,409.54
+5,model top 50%,500.0,0.67,539.95
+5,model score >= 0.20,188.68,0.38,403.84
+10,random 20% (expected),200.0,0.2,416.56
+10,call everyone,1000.0,1.0,2082.81
+10,model top 20%,199.98,0.4,1019.06
+10,model top 50%,500.0,0.67,1579.89
+10,model score >= 0.10,325.89,0.53,1304.76
+20,random 20% (expected),200.0,0.2,1033.12
+20,call everyone,1000.0,1.0,5165.61
+20,model top 20%,199.98,0.4,2238.1
+20,model top 50%,500.0,0.67,3659.79
+20,model score >= 0.05,894.12,0.95,4950.95
