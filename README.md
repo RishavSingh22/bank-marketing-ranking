@@ -4,6 +4,22 @@ Question: using only what a bank knows **before** the first call, can we rank cu
 
 Data: phone marketing campaigns of one Portuguese bank, 2008-2010 (UCI Bank Marketing, `bank-additional-full.csv`).
 
+Live app: https://bank-marketing-ranking.onrender.com/ (free instance, so the first load can take about a minute)
+
+## Screenshots
+
+![Result page](docs/screenshots/app-result.png)
+
+![Model comparison](docs/screenshots/app-comparison.png)
+
+![Ranking and call budget](docs/screenshots/app-ranking.png)
+
+![What the model uses](docs/screenshots/app-model-uses.png)
+
+![Score a made-up customer](docs/screenshots/app-score-customer.png)
+
+![Limits](docs/screenshots/app-limits.png)
+
 ## Result in plain words
 
 Everything below is measured on a **locked test block**: the last 20% of the rows (8,236 customers, in time order). It was scored once, at the end, after the model and all settings were frozen.
